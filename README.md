@@ -1,4 +1,6 @@
-# HCI Mobile App — Task & Deadline Management
+# Due Track — UI/UX Design
+
+[View Interactive Figma Prototype](https://www.figma.com/proto/dCmGUmhHYaFmItFcnqyQPs/Due-Track---UX-UI-Portfolio?node-id=0-1&t=2QwwCqQLeoLqNT5u-1)
 
 A mobile UI/UX design project for organizing academic assignments, tracking deadlines, and monitoring task progress.
 
